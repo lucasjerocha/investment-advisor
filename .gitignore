@@ -1,0 +1,33 @@
+# Ambiente Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Dados
+data/raw/
+data/processed/
+*.csv
+*.xlsx
+
+# Resultados
+resultados/*
+!resultados/.gitkeep
+
+# Outros
+.DS_Store
+*.log

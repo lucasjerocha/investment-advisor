@@ -1,0 +1,300 @@
+{
+    "clients": [
+        {
+            "investor_id": "inv_001",
+            "momento_de_vida": "Em transição profissional com pressão financeira",
+            "leitura_geral": "Cliente apresenta sinais de redução recente de renda e maior utilização do saldo ao longo do mês. O padrão indica menor previsibilidade financeira e maior preocupação com liquidez no curto prazo.",
+            "dinamica_de_renda": {
+                "descricao": "Renda principal recebida de forma recorrente no início do mês, com leve queda nos últimos períodos.",
+                "estabilidade": "media",
+                "tendencia": "queda",
+                "observacoes": "Maior dependência da entrada mensal, com pouca diversificação de fontes."
+            },
+            "padrao_de_gastos": {
+                "descricao": "Gastos concentrados em despesas essenciais, com redução de consumo discricionário recente.",
+                "tendencia": "ajuste",
+                "pressao_financeira": "moderada",
+                "observacoes": "Indícios de adaptação a nova realidade de renda."
+            },
+            "gestao_de_caixa": {
+                "descricao": "Saldo reduz significativamente ao longo do ciclo mensal.",
+                "comportamento": "consumo_progressivo",
+                "risco_liquidez": "medio",
+                "observacoes": "Menor folga financeira entre ciclos de renda."
+            },
+            "eventos_relevantes_inferidos": [
+                "possivel_reducao_de_renda",
+                "ajuste_de_padrao_de_vida"
+            ],
+            "tracos_comportamentais_inferidos": {
+                "planejamento_financeiro": "reativo",
+                "tolerancia_a_incerteza": "baixa",
+                "momento_psicologico": "cautela_e_adaptacao"
+            },
+            "implicacoes_para_relacionamento": {
+                "sensibilidade": "alta a perda e iliquidez",
+                "momento_para_contato": "apos entrada de renda",
+                "abertura_a_novidades": "baixa"
+            }
+        },
+        {
+            "investor_id": "inv_002",
+            "momento_de_vida": "Em crescimento de renda e organização financeira",
+            "leitura_geral": "Cliente apresenta aumento consistente de renda e melhora no controle financeiro. Há sinais de maior capacidade de poupança e organização de fluxo de caixa.",
+            "dinamica_de_renda": {
+                "descricao": "Entradas regulares com crescimento recente no valor médio.",
+                "estabilidade": "alta",
+                "tendencia": "alta",
+                "observacoes": "Possível evolução profissional ou nova fonte de renda."
+            },
+            "padrao_de_gastos": {
+                "descricao": "Gastos equilibrados, com manutenção de consumo e aumento proporcional da poupança.",
+                "tendencia": "estavel",
+                "pressao_financeira": "baixa",
+                "observacoes": "Sem sinais de stress financeiro."
+            },
+            "gestao_de_caixa": {
+                "descricao": "Manutenção de saldo positivo ao longo do mês.",
+                "comportamento": "equilibrado",
+                "risco_liquidez": "baixo",
+                "observacoes": "Boa gestão de fluxo de caixa."
+            },
+            "eventos_relevantes_inferidos": [
+                "aumento_de_renda",
+                "maior_organizacao_financeira"
+            ],
+            "tracos_comportamentais_inferidos": {
+                "planejamento_financeiro": "estruturado",
+                "tolerancia_a_incerteza": "media",
+                "momento_psicologico": "construcao_e_planejamento"
+            },
+            "implicacoes_para_relacionamento": {
+                "sensibilidade": "media a perda, alta a oportunidade",
+                "momento_para_contato": "logo apos recebimentos",
+                "abertura_a_novidades": "media"
+            }
+        },
+        {
+            "investor_id": "inv_003",
+            "momento_de_vida": "Em alta atividade financeira e otimização",
+            "leitura_geral": "Cliente apresenta elevado volume de movimentações financeiras, com comportamento ativo na gestão de recursos. Indica maior sofisticação e busca por eficiência.",
+            "dinamica_de_renda": {
+                "descricao": "Múltiplas entradas com variação ao longo do tempo.",
+                "estabilidade": "media",
+                "tendencia": "variavel",
+                "observacoes": "Possível renda variável ou múltiplas fontes."
+            },
+            "padrao_de_gastos": {
+                "descricao": "Gastos distribuídos e compatíveis com renda, sem sinais de pressão.",
+                "tendencia": "estavel",
+                "pressao_financeira": "baixa",
+                "observacoes": "Consumo alinhado com capacidade financeira."
+            },
+            "gestao_de_caixa": {
+                "descricao": "Gestão ativa de saldo, com entradas e saídas frequentes.",
+                "comportamento": "dinamico",
+                "risco_liquidez": "baixo",
+                "observacoes": "Não depende de manutenção de caixa elevado."
+            },
+            "eventos_relevantes_inferidos": [
+                "aumento_de_movimentacoes",
+                "gestao_ativa_de_recursos"
+            ],
+            "tracos_comportamentais_inferidos": {
+                "planejamento_financeiro": "ativo",
+                "tolerancia_a_incerteza": "media_alta",
+                "momento_psicologico": "otimizacao_e_controle"
+            },
+            "implicacoes_para_relacionamento": {
+                "sensibilidade": "baixa a ruído, alta a eficiência",
+                "momento_para_contato": "tempo real",
+                "abertura_a_novidades": "alta"
+            }
+        },
+        {
+            "investor_id": "inv_004",
+            "momento_de_vida": "Em expansão financeira acelerada",
+            "leitura_geral": "Cliente apresenta forte crescimento de renda e aumento relevante de movimentações de maior valor. Indica fase de expansão financeira e maior apetite por alocação de capital.",
+            "dinamica_de_renda": {
+                "descricao": "Entradas elevadas e crescentes ao longo do tempo.",
+                "estabilidade": "alta",
+                "tendencia": "alta",
+                "observacoes": "Alta capacidade de geração de caixa."
+            },
+            "padrao_de_gastos": {
+                "descricao": "Gastos elevados, porém proporcionais à renda.",
+                "tendencia": "expansao",
+                "pressao_financeira": "baixa",
+                "observacoes": "Sem sinais de restrição de consumo."
+            },
+            "gestao_de_caixa": {
+                "descricao": "Alta geração de caixa com manutenção de saldos elevados.",
+                "comportamento": "expansivo",
+                "risco_liquidez": "muito_baixo",
+                "observacoes": "Grande capacidade de absorver volatilidade."
+            },
+            "eventos_relevantes_inferidos": [
+                "crescimento_de_renda",
+                "aumento_de_capacidade_financeira"
+            ],
+            "tracos_comportamentais_inferidos": {
+                "planejamento_financeiro": "proativo",
+                "tolerancia_a_incerteza": "alta",
+                "momento_psicologico": "expansao_e_oportunidade"
+            },
+            "implicacoes_para_relacionamento": {
+                "sensibilidade": "baixa a perda, alta a oportunidade",
+                "momento_para_contato": "tempo real",
+                "abertura_a_novidades": "muito_alta"
+            }
+        },
+        {
+            "investor_id": "inv_005",
+            "momento_de_vida": "Em reposicionamento setorial com foco em eficiência",
+            "leitura_geral": "Cliente vem passando por uma fase de maior atenção a custo de oportunidade e prefere explicações diretas sobre trocas entre ativos. Há abertura para cortar posições com tese enfraquecida e migrar para nomes com fluxo de resultado mais claro.",
+            "dinamica_de_renda": {
+                "descricao": "Entradas regulares com estabilidade suficiente para manter planejamento, mas sem grande folga.",
+                "estabilidade": "media",
+                "tendencia": "estavel",
+                "observacoes": "Procura equilíbrio entre previsibilidade e melhora gradual de renda."
+            },
+            "padrao_de_gastos": {
+                "descricao": "Gastos controlados, com foco em prioridades e menor tolerância a desperdício de capital.",
+                "tendencia": "estavel",
+                "pressao_financeira": "baixa",
+                "observacoes": "Abre espaço para realocações se o racional for claro."
+            },
+            "gestao_de_caixa": {
+                "descricao": "Mantém caixa relevante para oportunidades táticas.",
+                "comportamento": "prudente",
+                "risco_liquidez": "baixo",
+                "observacoes": "Pode usar saldo parado para mover carteira de forma seletiva."
+            },
+            "eventos_relevantes_inferidos": [
+                "revisao_de_carteira",
+                "maior_foco_em_eficiencia"
+            ],
+            "tracos_comportamentais_inferidos": {
+                "planejamento_financeiro": "estruturado",
+                "tolerancia_a_incerteza": "media",
+                "momento_psicologico": "ajuste_e_realocacao"
+            },
+            "implicacoes_para_relacionamento": {
+                "sensibilidade": "média a teses fracas, alta a oportunidade clara",
+                "momento_para_contato": "após fechamento e resumo objetivo",
+                "abertura_a_novidades": "media_alta"
+            }
+        },
+        {
+            "investor_id": "inv_006",
+            "momento_de_vida": "Em expansão de patrimônio com rotação tática",
+            "leitura_geral": "Cliente apresenta perfil de maior apetite por movimentos táticos e busca capturar assimetrias de curto prazo. Aceita reduzir exposições quando a tese enfraquece e prefere realocações com justificativa direta.",
+            "dinamica_de_renda": {
+                "descricao": "Entradas elevadas e consistentes, com espaço para assumir mais risco em teses de qualidade.",
+                "estabilidade": "alta",
+                "tendencia": "alta",
+                "observacoes": "Permite manter carteira ativa e com maior beta."
+            },
+            "padrao_de_gastos": {
+                "descricao": "Gastos compatíveis com a renda, sem restrição relevante de consumo.",
+                "tendencia": "estavel",
+                "pressao_financeira": "baixa",
+                "observacoes": "Não depende de liquidez imediata elevada."
+            },
+            "gestao_de_caixa": {
+                "descricao": "Mantém caixa para movimentos oportunísticos e rotações rápidas.",
+                "comportamento": "tatico",
+                "risco_liquidez": "baixo",
+                "observacoes": "Pode realocar rápido entre commodities, financeiro e crescimento."
+            },
+            "eventos_relevantes_inferidos": [
+                "reposicionamento_tatico",
+                "busca_por_assimetrias"
+            ],
+            "tracos_comportamentais_inferidos": {
+                "planejamento_financeiro": "proativo",
+                "tolerancia_a_incerteza": "alta",
+                "momento_psicologico": "agressivo_e_oportunista"
+            },
+            "implicacoes_para_relacionamento": {
+                "sensibilidade": "baixa a ruído, alta a oportunidade",
+                "momento_para_contato": "tempo real",
+                "abertura_a_novidades": "muito_alta"
+            }
+        },
+        {
+            "investor_id": "inv_007",
+            "momento_de_vida": "Recuperando-se financeiramente: focado em qualidade, não quantidade",
+            "leitura_geral": "Cliente passou por um período desafiador e agora está sendo muito seletivo — não quer desperdiçar nem tempo nem capital. Quer menos ativos, porém melhores. Responde bem a propostas diretas e bem fundamentadas, especialmente se envolvem trocar coisas fracas por oportunidades claras.",
+            "dinamica_de_renda": {
+                "descricao": "Entradas regulares com estabilidade suficiente para manter planejamento, mas sem grande folga.",
+                "estabilidade": "media",
+                "tendencia": "estavel",
+                "observacoes": "Procura equilíbrio entre previsibilidade e melhora gradual de renda."
+            },
+            "padrao_de_gastos": {
+                "descricao": "Gastos controlados, com foco em prioridades e menor tolerância a desperdício de capital.",
+                "tendencia": "estavel",
+                "pressao_financeira": "baixa",
+                "observacoes": "Abre espaço para realocações se o racional for claro."
+            },
+            "gestao_de_caixa": {
+                "descricao": "Mantém caixa relevante para oportunidades táticas.",
+                "comportamento": "prudente",
+                "risco_liquidez": "baixo",
+                "observacoes": "Pode usar saldo parado para mover carteira de forma seletiva."
+            },
+            "eventos_relevantes_inferidos": [
+                "consolidacao_financeira",
+                "maior_foco_em_qualidade"
+            ],
+            "tracos_comportamentais_inferidos": {
+                "planejamento_financeiro": "estruturado",
+                "tolerancia_a_incerteza": "media",
+                "momento_psicologico": "pragmático e disciplinado — menos emoção, mais rigor"
+            },
+            "implicacoes_para_relacionamento": {
+                "sensibilidade": "nenhuma tolerância a ruído ou ideia vaga — precisa ser claro e concreto",
+                "momento_para_contato": "com proposta em mão, não para explorar",
+                "abertura_a_novidades": "alta, se fizer sentido prático"
+            }
+        },
+        {
+            "investor_id": "inv_008",
+            "momento_de_vida": "Em rotação tática em commodities e qualidade",
+            "leitura_geral": "Cliente aceita rotações rápidas quando o macro muda e procura capturar assimetrias entre commodities, financeiro e growth de qualidade. Costuma reduzir exposições assim que enxerga deterioração de tese em ativos específicos.",
+            "dinamica_de_renda": {
+                "descricao": "Entradas elevadas e consistentes, com espaço para assumir mais risco em teses de qualidade.",
+                "estabilidade": "alta",
+                "tendencia": "alta",
+                "observacoes": "Permite manter carteira ativa e com maior beta."
+            },
+            "padrao_de_gastos": {
+                "descricao": "Gastos compatíveis com a renda, sem restrição relevante de consumo.",
+                "tendencia": "estavel",
+                "pressao_financeira": "baixa",
+                "observacoes": "Não depende de liquidez imediata elevada."
+            },
+            "gestao_de_caixa": {
+                "descricao": "Mantém caixa para movimentos oportunísticos e rotações rápidas.",
+                "comportamento": "tatico",
+                "risco_liquidez": "baixo",
+                "observacoes": "Pode realocar rápido entre commodities, financeiro e crescimento."
+            },
+            "eventos_relevantes_inferidos": [
+                "reposicionamento_tatico",
+                "busca_por_assimetrias"
+            ],
+            "tracos_comportamentais_inferidos": {
+                "planejamento_financeiro": "proativo",
+                "tolerancia_a_incerteza": "alta",
+                "momento_psicologico": "agressivo_e_oportunista"
+            },
+            "implicacoes_para_relacionamento": {
+                "sensibilidade": "baixa a ruído, alta a oportunidade",
+                "momento_para_contato": "tempo real",
+                "abertura_a_novidades": "muito_alta"
+            }
+        }
+    ]
+}

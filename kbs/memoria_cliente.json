@@ -1,0 +1,195 @@
+{
+    "clients":  [
+                    {
+                        "investor_id":  "inv_001",
+                        "preferencias_duradouras":  {
+                                                        "liquidez":  "alta",
+                                                        "risco":  "baixo",
+                                                        "proatividade":  "baixa",
+                                                        "explicacao":  "objetiva"
+                                                    },
+                        "restricoes_persistentes":  [
+                                                        "evitar volatilidade elevada",
+                                                        "evitar cripto",
+                                                        "preferir instrumentos com liquidez rapida"
+                                                    ],
+                        "historico_relevante":  [
+                                                    "responde melhor a sinais de preservacao de capital",
+                                                    "tende a reduzir exposicao quando o ambiente macro aperta",
+                                                    "nao gosta de recomendacoes agressivas em ciclos de incerteza"
+                                                ],
+                        "observacoes_para_teste":  [
+                                                       "bom caso para testar recomendacao defensiva",
+                                                       "bom caso para testar aversao a pressao de juros e risco",
+                                                       "bom caso para testar conflitos entre renda fixa e liquidez"
+                                                   ]
+                    },
+                    {
+                        "investor_id":  "inv_002",
+                        "preferencias_duradouras":  {
+                                                        "liquidez":  "media",
+                                                        "risco":  "medio",
+                                                        "proatividade":  "media",
+                                                        "explicacao":  "analitica"
+                                                    },
+                        "restricoes_persistentes":  [
+                                                        "evitar concentracao excessiva em um unico tema",
+                                                        "aceita risco moderado desde que o racional seja claro"
+                                                    ],
+                        "historico_relevante":  [
+                                                    "costuma reagir bem a oportunidades de crescimento com protecao",
+                                                    "aceita diversificacao entre renda fixa, variavel e internacional",
+                                                    "tende a reequilibrar a carteira quando o sinal macro muda"
+                                                ],
+                        "observacoes_para_teste":  [
+                                                       "bom caso para testar equilibrio entre protecao e crescimento",
+                                                       "bom caso para testar impactos mistos de macro e setor",
+                                                       "bom caso para testar recomendacoes com diversificacao"
+                                                   ]
+                    },
+                    {
+                        "investor_id":  "inv_003",
+                        "preferencias_duradouras":  {
+                                                        "liquidez":  "baixa",
+                                                        "risco":  "alto",
+                                                        "proatividade":  "alta",
+                                                        "explicacao":  "tecnica"
+                                                    },
+                        "restricoes_persistentes":  [
+                                                        "aceita volatilidade maior se houver tese",
+                                                        "nao precisa manter caixa elevado",
+                                                        "aceita maior exposicao a crescimento e narrativas de ciclo"
+                                                    ],
+                        "historico_relevante":  [
+                                                    "responde bem a sinais de oportunidade e assimetria",
+                                                    "tem tolerancia para teses de maior beta",
+                                                    "pode aumentar risco quando o ambiente favorece ativos descontados"
+                                                ],
+                        "observacoes_para_teste":  [
+                                                       "bom caso para testar sinais de risco-on",
+                                                       "bom caso para testar efeito de noticias globais em equities e cripto",
+                                                       "bom caso para testar analise de impulso e setorial"
+                                                   ]
+                    },
+                    {
+                        "investor_id":  "inv_004",
+                        "preferencias_duradouras":  {
+                                                        "liquidez":  "baixa",
+                                                        "risco":  "muito_alto",
+                                                        "proatividade":  "muito_alta",
+                                                        "explicacao":  "detalhada"
+                                                    },
+                        "restricoes_persistentes":  [
+                                                        "aceita maior volatilidade",
+                                                        "aceita posicoes taticas mais agressivas",
+                                                        "interessa-se por ativos de maior convexidade"
+                                                    ],
+                        "historico_relevante":  [
+                                                    "costuma explorar temas de maior crescimento",
+                                                    "aceita cripto e internacional como parte da tese",
+                                                    "tem apetite para ajustes mais rapidos de carteira"
+                                                ],
+                        "observacoes_para_teste":  [
+                                                       "bom caso para testar alocacao agressiva",
+                                                       "bom caso para testar combinacao de cripto e equities",
+                                                       "bom caso para testar leitura de temas macro com alta tolerancia a risco"
+                                                   ]
+                    },
+                    {
+                        "investor_id":  "inv_005",
+                        "preferencias_duradouras":  {
+                                                        "liquidez":  "media",
+                                                        "risco":  "medio",
+                                                        "proatividade":  "media",
+                                                        "explicacao":  "direta"
+                                                    },
+                        "restricoes_persistentes":  [
+                                                        "evitar teses sem catalisador claro",
+                                                        "prefere argumentos objetivos por ticker",
+                                                        "gosta de sinalizar reducao em ativos com tese enfraquecida"
+                                                    ],
+                        "historico_relevante":  [
+                                                    "responde bem a rotacao de varejo para bancos ou qualidade",
+                                                    "aceita cortar nome prejudicado por noticia negativa",
+                                                    "prefere mensagens curtas com acao clara"
+                                                ],
+                        "observacoes_para_teste":  [
+                                                       "bom caso para testar saida de varejo pressionado",
+                                                       "bom caso para testar realocacao para ITUB4 ou WEGE3",
+                                                       "bom caso para testar uso de saldo parado em reposicao tÃ¡tica"
+                                                   ]
+                    },
+                    {
+                        "investor_id":  "inv_006",
+                        "preferencias_duradouras":  {
+                                                        "liquidez":  "baixa",
+                                                        "risco":  "alto",
+                                                        "proatividade":  "alta",
+                                                        "explicacao":  "objetiva"
+                                                    },
+                        "restricoes_persistentes":  [
+                                                        "aceita vender ativo quando a tese deteriora",
+                                                        "prefere rotacao entre commodities, financeiro e qualidade",
+                                                        "tolera maior variacao se o racional for forte"
+                                                    ],
+                        "historico_relevante":  [
+                                                    "costuma aproveitar noticias negativas para reduzir posicao antes de acelerar perdas",
+                                                    "gosta de reforcar ativos com fluxo de resultado melhor",
+                                                    "tem paciencia para deslocar capital entre teses"
+                                                ],
+                        "observacoes_para_teste":  [
+                                                       "bom caso para testar saida de VALE3 e entrada em ITUB4 ou WEGE3",
+                                                       "bom caso para testar recomendacao de rotacao tÃ¡tica",
+                                                       "bom caso para testar leitura de commodity negativa e qualidade positiva"
+                                                   ]
+                    },
+                    {
+                        "investor_id":  "inv_007",
+                        "preferencias_duradouras":  {
+                                                        "liquidez":  "media",
+                                                        "risco":  "medio",
+                                                        "proatividade":  "media",
+                                                        "explicacao":  "direta"
+                                                    },
+                        "restricoes_persistentes":  [
+                                                        "evitar teses sem catalisador claro",
+                                                        "prefere argumentos objetivos por ticker",
+                                                        "gosta de sinalizar reducao em ativos com tese enfraquecida"
+                                                    ],
+                        "historico_relevante":  [
+                                                    "responde bem a rotacao de varejo para bancos ou qualidade",
+                                                    "aceita cortar nome prejudicado por noticia negativa",
+                                                    "prefere mensagens curtas com acao clara"
+                                                ],
+                        "observacoes_para_teste":  [
+                                                       "bom caso para testar saida de varejo pressionado",
+                                                       "bom caso para testar realocacao para ITUB4 ou WEGE3",
+                                                       "bom caso para testar uso de saldo parado em reposicao tatica"
+                                                   ]
+                    },
+                    {
+                        "investor_id":  "inv_008",
+                        "preferencias_duradouras":  {
+                                                        "liquidez":  "baixa",
+                                                        "risco":  "alto",
+                                                        "proatividade":  "alta",
+                                                        "explicacao":  "objetiva"
+                                                    },
+                        "restricoes_persistentes":  [
+                                                        "aceita vender ativo quando a tese deteriora",
+                                                        "prefere rotacao entre commodities, financeiro e qualidade",
+                                                        "tolera maior variacao se o racional for forte"
+                                                    ],
+                        "historico_relevante":  [
+                                                    "costuma aproveitar noticias negativas para reduzir posicao antes de acelerar perdas",
+                                                    "gosta de reforcar ativos com fluxo de resultado melhor",
+                                                    "tem paciencia para deslocar capital entre teses"
+                                                ],
+                        "observacoes_para_teste":  [
+                                                       "bom caso para testar saida de VALE3 e entrada em ITUB4 ou WEGE3",
+                                                       "bom caso para testar recomendacao de rotacao tatica",
+                                                       "bom caso para testar leitura de commodity negativa e qualidade positiva"
+                                                   ]
+                    }
+                ]
+}

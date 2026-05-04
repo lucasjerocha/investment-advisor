@@ -1,0 +1,270 @@
+{
+  "portfolios": [
+    {
+      "investor_id": "inv_001",
+      "perfil": "conservador",
+      "alocacao_atual": {
+        "renda_fixa": 0.92,
+        "renda_variavel": 0.04,
+        "cripto": 0.00,
+        "internacional": 0.04
+      },
+      "posicoes": {
+        "renda_fixa": {
+          "pos": 0.70,
+          "pre": 0.12,
+          "ipca": 0.10
+        },
+        "renda_variavel": {
+          "TAEE11": 0.015,
+          "EGIE3": 0.010,
+          "ITUB4": 0.010,
+          "BBDC4": 0.005
+        },
+        "internacional": {
+          "IVVB11": 0.025,
+          "EURP11": 0.015
+        },
+        "cripto": {}
+      }
+    },
+
+    {
+      "investor_id": "inv_002",
+      "perfil": "moderado",
+      "alocacao_atual": {
+        "renda_fixa": 0.68,
+        "renda_variavel": 0.22,
+        "cripto": 0.00,
+        "internacional": 0.10
+      },
+      "posicoes": {
+        "renda_fixa": {
+          "pos": 0.45,
+          "pre": 0.13,
+          "ipca": 0.10
+        },
+        "renda_variavel": {
+          "VALE3": 0.05,
+          "PETR4": 0.04,
+          "ITUB4": 0.03,
+          "WEGE3": 0.03,
+          "ABEV3": 0.02,
+          "LREN3": 0.02,
+          "B3SA3": 0.03
+        },
+        "internacional": {
+          "IVVB11": 0.06,
+          "NASDAQ:QQQ": 0.04
+        },
+        "cripto": {}
+      }
+    },
+
+    {
+      "investor_id": "inv_003",
+      "perfil": "arrojado",
+      "alocacao_atual": {
+        "renda_fixa": 0.25,
+        "renda_variavel": 0.60,
+        "cripto": 0.00,
+        "internacional": 0.15
+      },
+      "posicoes": {
+        "renda_fixa": {
+          "pos": 0.15,
+          "pre": 0.05,
+          "ipca": 0.05
+        },
+        "renda_variavel": {
+          "BBDC4": 0.12,
+          "SANB11": 0.10,
+          "ABEV3": 0.10,
+          "CCRO3": 0.08,
+          "PCAR3": 0.08,
+          "MULT3": 0.07,
+          "XPBR31": 0.05
+        },
+        "internacional": {
+          "IVVB11": 0.10,
+          "EURP11": 0.05
+        },
+        "cripto": {}
+      }
+    },
+
+    {
+      "investor_id": "inv_004",
+      "perfil": "agressivo",
+      "alocacao_atual": {
+        "renda_fixa": 0.08,
+        "renda_variavel": 0.70,
+        "cripto": 0.10,
+        "internacional": 0.12
+      },
+      "posicoes": {
+        "renda_fixa": {
+          "pos": 0.05,
+          "pre": 0.02,
+          "ipca": 0.01
+        },
+        "renda_variavel": {
+          "VALE3": 0.10,
+          "PETR4": 0.08,
+          "ITUB4": 0.07,
+          "WEGE3": 0.08,
+          "RENT3": 0.06,
+          "MGLU3": 0.05,
+          "LREN3": 0.05,
+          "SUZB3": 0.05,
+          "B3SA3": 0.04,
+          "RAIL3": 0.06,
+          "ELET3": 0.06
+        },
+        "internacional": {
+          "NASDAQ:QQQ": 0.05,
+          "NYSE:SPY": 0.04,
+          "ARKK": 0.03
+        },
+        "cripto": {
+          "BTC": 0.07,
+          "ETH": 0.03
+        }
+      }
+    },
+
+    {
+      "investor_id": "inv_005",
+      "perfil": "moderado",
+      "alocacao_atual": {
+        "renda_fixa": 0.52,
+        "renda_variavel": 0.36,
+        "cripto": 0.00,
+        "internacional": 0.12
+      },
+      "posicoes": {
+        "renda_fixa": {
+          "pos": 0.28,
+          "pre": 0.14,
+          "ipca": 0.10
+        },
+        "renda_variavel": {
+          "MGLU3": 0.09,
+          "LREN3": 0.08,
+          "ITUB4": 0.05,
+          "WEGE3": 0.04,
+          "PETR4": 0.03,
+          "B3SA3": 0.04
+        },
+        "internacional": {
+          "IVVB11": 0.07,
+          "NASDAQ:QQQ": 0.05
+        },
+        "cripto": {}
+      }
+    },
+
+    {
+      "investor_id": "inv_006",
+      "perfil": "arrojado",
+      "alocacao_atual": {
+        "renda_fixa": 0.26,
+        "renda_variavel": 0.52,
+        "cripto": 0.05,
+        "internacional": 0.17
+      },
+      "posicoes": {
+        "renda_fixa": {
+          "pos": 0.12,
+          "pre": 0.08,
+          "ipca": 0.06
+        },
+        "renda_variavel": {
+          "VALE3": 0.12,
+          "PETR4": 0.10,
+          "ITUB4": 0.08,
+          "WEGE3": 0.07,
+          "SUZB3": 0.05,
+          "ELET3": 0.05,
+          "RAIL3": 0.05
+        },
+        "internacional": {
+          "IVVB11": 0.08,
+          "NASDAQ:QQQ": 0.05,
+          "ARKK": 0.04
+        },
+        "cripto": {
+          "BTC": 0.03,
+          "ETH": 0.02
+        }
+      }
+    },
+
+    {
+      "investor_id": "inv_007",
+      "perfil": "moderado",
+      "alocacao_atual": {
+        "renda_fixa": 0.38,
+        "renda_variavel": 0.47,
+        "cripto": 0.00,
+        "internacional": 0.15
+      },
+      "posicoes": {
+        "renda_fixa": {
+          "pos": 0.20,
+          "pre": 0.10,
+          "ipca": 0.08
+        },
+        "renda_variavel": {
+          "MGLU3": 0.10,
+          "LREN3": 0.09,
+          "B3SA3": 0.08,
+          "ELET3": 0.07,
+          "ITUB4": 0.06,
+          "WEGE3": 0.05,
+          "PETR4": 0.02
+        },
+        "internacional": {
+          "IVVB11": 0.09,
+          "NASDAQ:QQQ": 0.06
+        },
+        "cripto": {}
+      }
+    },
+
+    {
+      "investor_id": "inv_008",
+      "perfil": "arrojado",
+      "alocacao_atual": {
+        "renda_fixa": 0.24,
+        "renda_variavel": 0.53,
+        "cripto": 0.05,
+        "internacional": 0.18
+      },
+      "posicoes": {
+        "renda_fixa": {
+          "pos": 0.12,
+          "pre": 0.07,
+          "ipca": 0.05
+        },
+        "renda_variavel": {
+          "VALE3": 0.14,
+          "SUZB3": 0.11,
+          "PETR4": 0.09,
+          "ITUB4": 0.08,
+          "WEGE3": 0.06,
+          "B3SA3": 0.05
+        },
+        "internacional": {
+          "IVVB11": 0.10,
+          "NASDAQ:QQQ": 0.05,
+          "ARKK": 0.03
+        },
+        "cripto": {
+          "BTC": 0.03,
+          "ETH": 0.02
+        }
+      }
+    }
+  ]
+}

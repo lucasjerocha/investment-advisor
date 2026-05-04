@@ -1,0 +1,156 @@
+{
+  "investors": [
+    {
+      "id": "inv_001",
+      "nome": "João Silva",
+      "perfil": "conservador",
+      "objetivo": "preservacao_de_capital",
+      "horizonte_anos": 2,
+      "tolerancia_risco": "baixa",
+      "liquidez_preferida": "alta",
+      "restricoes": {
+        "volatilidade_max": 0.05,
+        "perda_max_aceitavel": 0.05
+      },
+      "alocacao_recomendada": {
+        "renda_fixa": [0.80, 0.95],
+        "renda_variavel": [0.00, 0.10],
+        "cripto": [0.00, 0.00],
+        "internacional": [0.00, 0.10]
+      }
+    },
+    {
+      "id": "inv_002",
+      "nome": "Maria Oliveira",
+      "perfil": "moderado",
+      "objetivo": "equilibrio_crescimento_protecao",
+      "horizonte_anos": 5,
+      "tolerancia_risco": "media",
+      "liquidez_preferida": "media",
+      "restricoes": {
+        "volatilidade_max": 0.10,
+        "perda_max_aceitavel": 0.10
+      },
+      "alocacao_recomendada": {
+        "renda_fixa": [0.50, 0.70],
+        "renda_variavel": [0.20, 0.40],
+        "cripto": [0.00, 0.05],
+        "internacional": [0.10, 0.20]
+      }
+    },
+    {
+      "id": "inv_003",
+      "nome": "Carlos Pereira",
+      "perfil": "arrojado",
+      "objetivo": "crescimento_de_capital",
+      "horizonte_anos": 8,
+      "tolerancia_risco": "alta",
+      "liquidez_preferida": "baixa",
+      "restricoes": {
+        "volatilidade_max": 0.20,
+        "perda_max_aceitavel": 0.20
+      },
+      "alocacao_recomendada": {
+        "renda_fixa": [0.20, 0.40],
+        "renda_variavel": [0.40, 0.70],
+        "cripto": [0.00, 0.10],
+        "internacional": [0.10, 0.30]
+      }
+    },
+    {
+      "id": "inv_004",
+      "nome": "Ana Costa",
+      "perfil": "agressivo",
+      "objetivo": "maximizacao_retorno",
+      "horizonte_anos": 10,
+      "tolerancia_risco": "muito_alta",
+      "liquidez_preferida": "baixa",
+      "restricoes": {
+        "volatilidade_max": 0.30,
+        "perda_max_aceitavel": 0.30
+      },
+      "alocacao_recomendada": {
+        "renda_fixa": [0.00, 0.20],
+        "renda_variavel": [0.60, 0.90],
+        "cripto": [0.05, 0.20],
+        "internacional": [0.20, 0.40]
+      }
+    },
+    {
+      "id": "inv_005",
+      "nome": "Fernanda Alves",
+      "perfil": "moderado",
+      "objetivo": "reposicionamento_setorial",
+      "horizonte_anos": 4,
+      "tolerancia_risco": "media",
+      "liquidez_preferida": "media",
+      "restricoes": {
+        "volatilidade_max": 0.12,
+        "perda_max_aceitavel": 0.12
+      },
+      "alocacao_recomendada": {
+        "renda_fixa": [0.45, 0.65],
+        "renda_variavel": [0.25, 0.45],
+        "cripto": [0.00, 0.05],
+        "internacional": [0.10, 0.20]
+      }
+    },
+    {
+      "id": "inv_006",
+      "nome": "Ricardo Nunes",
+      "perfil": "arrojado",
+      "objetivo": "rotacao_tatica_e_crescimento",
+      "horizonte_anos": 7,
+      "tolerancia_risco": "alta",
+      "liquidez_preferida": "baixa",
+      "restricoes": {
+        "volatilidade_max": 0.18,
+        "perda_max_aceitavel": 0.18
+      },
+      "alocacao_recomendada": {
+        "renda_fixa": [0.20, 0.40],
+        "renda_variavel": [0.40, 0.70],
+        "cripto": [0.00, 0.10],
+        "internacional": [0.15, 0.30]
+      }
+    },
+    {
+      "id": "inv_007",
+      "nome": "Paulo Mendes",
+      "perfil": "moderado",
+      "objetivo": "corte_de_teses_fracas_e_reposicao",
+      "horizonte_anos": 4,
+      "tolerancia_risco": "media",
+      "liquidez_preferida": "media",
+      "restricoes": {
+        "volatilidade_max": 0.12,
+        "perda_max_aceitavel": 0.12
+      },
+      "alocacao_recomendada": {
+        "renda_fixa": [0.45, 0.65],
+        "renda_variavel": [0.25, 0.45],
+        "cripto": [0.00, 0.05],
+        "internacional": [0.10, 0.20]
+      }
+    },
+    {
+      "id": "inv_008",
+      "nome": "Carla Rocha",
+      "perfil": "arrojado",
+      "objetivo": "rotacao_tatica_com_foco_em_qualidade",
+      "horizonte_anos": 6,
+      "tolerancia_risco": "alta",
+      "liquidez_preferida": "baixa",
+      "restricoes": {
+        "volatilidade_max": 0.18,
+        "perda_max_aceitavel": 0.18
+      },
+      "alocacao_recomendada": {
+        "renda_fixa": [0.20, 0.40],
+        "renda_variavel": [0.40, 0.70],
+        "cripto": [0.00, 0.10],
+        "internacional": [0.15, 0.30]
+      }
+    }
+  ]
+}
