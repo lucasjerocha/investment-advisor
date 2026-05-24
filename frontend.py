@@ -27,12 +27,12 @@ st.set_page_config(
     initial_sidebar_state="expanded",
 )
 
-# Design Tokens Itaú Unibanco
+# Design Tokens - Professional Color System
 COLORS = {
-    # Primários - LARANJA ITAÚ
-    "primary-600": "#FF8C00",      # Laranja Itaú (Principal)
-    "primary-500": "#FFA500",      # Laranja Lighter
-    "primary-700": "#E67E00",      # Laranja Darker
+    # Primários - AZUL PROFISSIONAL
+    "primary-600": "#1E40AF",      # Azul Profissional (Principal)
+    "primary-500": "#3B82F6",      # Azul Lighter
+    "primary-700": "#1E3A8A",      # Azul Darker
 
     # Neutros
     "neutral-100": "#F8F9FA",      # Cinza claro
@@ -56,7 +56,7 @@ COLORS = {
     "asset-international": "#0284C7",  # Internacional
 }
 
-# Estilos Itaú Design System — Design Profissional
+# Professional Design System
 st.markdown(f"""
 <style>
     /* Root - Fonte e cores base */
@@ -65,19 +65,19 @@ st.markdown(f"""
         box-sizing: border-box;
     }}
 
-    /* Background com gradiente sutil laranja */
+    /* Background com gradiente sutil azul */
     .main {{
-        background: linear-gradient(135deg, #FFFBF5 0%, #FFF5E6 100%);
+        background: linear-gradient(135deg, #F0F4F8 0%, #E9F0F8 100%);
     }}
 
     body {{
-        background: linear-gradient(135deg, #FFFBF5 0%, #FFF5E6 100%) !important;
+        background: linear-gradient(135deg, #F0F4F8 0%, #E9F0F8 100%) !important;
         color: {COLORS['neutral-900']};
     }}
 
     /* Sidebar com gradiente */
     [data-testid="stSidebar"] {{
-        background: linear-gradient(180deg, #FFF9F0 0%, #FFFBF5 100%);
+        background: linear-gradient(180deg, #F9FAFB 0%, #F0F4F8 100%);
     }}
 
     /* Remover fundo padrão */
@@ -166,13 +166,13 @@ st.markdown(f"""
     /* ==================== CARDS ==================== */
 
     .card-contexto {{
-        background: linear-gradient(135deg, #FFFFFF 0%, #FFFBF5 100%);
-        border: 1px solid #FFE4CC;
+        background: linear-gradient(135deg, #FFFFFF 0%, #F0F4F8 100%);
+        border: 1px solid #BFE7FF;
         border-left: 6px solid {COLORS['primary-600']};
         padding: 20px;
         border-radius: 8px;
         margin: 16px 0;
-        box-shadow: 0 4px 12px rgba(255, 140, 0, 0.08);
+        box-shadow: 0 4px 12px rgba(30, 64, 175, 0.08);
         transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
         position: relative;
         overflow: hidden;
@@ -191,7 +191,7 @@ st.markdown(f"""
     }}
 
     .card-contexto:hover {{
-        box-shadow: 0 8px 24px rgba(255, 140, 0, 0.15);
+        box-shadow: 0 8px 24px rgba(30, 64, 175, 0.15);
         transform: translateY(-2px);
         border-color: {COLORS['primary-600']};
     }}
@@ -334,26 +334,26 @@ if "processando" not in st.session_state:
 # ============================================================================
 
 with st.sidebar:
-    # Header profissional com gradiente laranja
+    # Header profissional com gradiente azul
     st.markdown("""
     <style>
-        .itau-header {
-            background: linear-gradient(135deg, #FF8C00 0%, #E67E00 100%);
+        .app-header {
+            background: linear-gradient(135deg, #1E40AF 0%, #1E3A8A 100%);
             padding: 32px 20px;
             border-radius: 12px;
             margin: -20px -20px 32px -20px;
             text-align: center;
-            box-shadow: 0 4px 12px rgba(255, 140, 0, 0.15);
+            box-shadow: 0 4px 12px rgba(30, 64, 175, 0.15);
         }
 
-        .itau-logo {
+        .app-logo {
             max-width: 100%;
             height: auto;
             margin-bottom: 16px;
             filter: brightness(1.05);
         }
 
-        .itau-title {
+        .app-title {
             font-size: 18px;
             font-weight: 700;
             color: #FFFFFF;
@@ -361,7 +361,7 @@ with st.sidebar:
             text-shadow: 0 2px 4px rgba(0,0,0,0.1);
         }
 
-        .itau-subtitle {
+        .app-subtitle {
             font-size: 12px;
             color: rgba(255, 255, 255, 0.9);
             font-weight: 500;
@@ -369,11 +369,10 @@ with st.sidebar:
         }
     </style>
 
-    <div class="itau-header">
-        <img src="https://assets.b9.com.br/wp-content/uploads/2023/12/itau-nova-marca-1280x720.png"
-             alt="Itaú Unibanco" class="itau-logo" style="max-width: 180px; margin-bottom: 16px;">
-        <div class="itau-title">Recomendações e Realocações Proativas</div>
-        <div class="itau-subtitle">Análise de Investimentos em cima de Notícias Financeiras</div>
+    <div class="app-header">
+        <div style="font-size: 48px; margin-bottom: 8px;">📊</div>
+        <div class="app-title">Investment Advisor</div>
+        <div class="app-subtitle">Análise de Investimentos em cima de Notícias Financeiras</div>
     </div>
     """, unsafe_allow_html=True)
 
@@ -433,11 +432,11 @@ if st.session_state.cliente_selecionado:
     st.markdown("""
     <style>
         .header-container {{
-            background: linear-gradient(135deg, #FF8C00 0%, #E67E00 50%, #FF8C00 100%);
+            background: linear-gradient(135deg, #1E40AF 0%, #1E3A8A 50%, #1E40AF 100%);
             padding: 32px;
             border-radius: 12px;
             margin-bottom: 28px;
-            box-shadow: 0 8px 32px rgba(255, 140, 0, 0.2);
+            box-shadow: 0 8px 32px rgba(30, 64, 175, 0.2);
             text-align: center;
         }}
 
@@ -475,11 +474,11 @@ if st.session_state.cliente_selecionado:
     st.markdown(f"""
     <style>
         .client-card {{
-            background: linear-gradient(135deg, #FF8C00 0%, #E67E00 100%);
+            background: linear-gradient(135deg, #1E40AF 0%, #1E3A8A 100%);
             padding: 24px;
             border-radius: 12px;
             margin-bottom: 28px;
-            box-shadow: 0 8px 24px rgba(255, 140, 0, 0.15);
+            box-shadow: 0 8px 24px rgba(30, 64, 175, 0.15);
             border: none;
         }}
 
@@ -505,6 +504,7 @@ if st.session_state.cliente_selecionado:
             margin-top: 8px;
             text-transform: uppercase;
             letter-spacing: 0.5px;
+            border: 1px solid rgba(255,255,255,0.4);
         }}
 
         .client-id {{
@@ -623,7 +623,7 @@ if st.session_state.cliente_selecionado:
             background: linear-gradient(135deg, rgba(255, 140, 0, 0.05) 0%, rgba(230, 126, 0, 0.05) 100%);
             padding: 28px;
             border-radius: 12px;
-            border: 2px solid #FFE4CC;
+            border: 2px solid #BFE7FF;
             margin: 20px 0;
         }}
 
@@ -637,7 +637,7 @@ if st.session_state.cliente_selecionado:
             font-size: 16px;
             font-weight: 700;
             cursor: pointer;
-            box-shadow: 0 8px 20px rgba(255, 140, 0, 0.3);
+            box-shadow: 0 8px 20px rgba(30, 64, 175, 0.3);
             transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
             text-shadow: 0 2px 4px rgba(0,0,0,0.1);
             letter-spacing: 0.5px;
@@ -645,12 +645,12 @@ if st.session_state.cliente_selecionado:
 
         .cta-button:hover {{
             transform: translateY(-2px);
-            box-shadow: 0 12px 28px rgba(255, 140, 0, 0.4);
+            box-shadow: 0 12px 28px rgba(30, 64, 175, 0.4);
         }}
 
         .cta-button:active {{
             transform: translateY(0);
-            box-shadow: 0 6px 16px rgba(255, 140, 0, 0.3);
+            box-shadow: 0 6px 16px rgba(30, 64, 175, 0.3);
         }}
 
         .cta-text {{
@@ -719,11 +719,11 @@ if st.session_state.cliente_selecionado:
         st.markdown("""
         <style>
             .result-header {{
-                background: linear-gradient(135deg, #FF8C00 0%, #E67E00 100%);
+                background: linear-gradient(135deg, #1E40AF 0%, #1E3A8A 100%);
                 padding: 20px 24px;
                 border-radius: 8px;
                 margin: 24px 0;
-                box-shadow: 0 6px 20px rgba(255, 140, 0, 0.15);
+                box-shadow: 0 6px 20px rgba(30, 64, 175, 0.15);
             }}
 
             .result-header-title {{

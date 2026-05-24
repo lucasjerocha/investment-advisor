@@ -28,6 +28,12 @@ data/processed/
 resultados/*
 !resultados/.gitkeep
 
+# Especificações e Documentação (não versionada)
+spec-*.md
+DESIGN_SYSTEM*.md
+FRONTEND_GUIA.md
+REFACTORING_LOG.md
+
 # Outros
 .DS_Store
 *.log
